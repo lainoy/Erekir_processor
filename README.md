@@ -4,7 +4,7 @@ A separate 2x2 Erekir Logic Processor for Mindustry v8.
 
 - Does not replace or modify the vanilla Logic Processor.
 - Same logic speed and link range as the vanilla Logic Processor: 8 instructions/tick (480 per second), 22 tiles.
-- Build time: 20 seconds.
+- Build time: 8 seconds.
 - Research prerequisite: Large Canvas.
 - Additional research objective: land on Crossroads.
 - Uses the exact Prime Control Core sprite supplied in the request.
