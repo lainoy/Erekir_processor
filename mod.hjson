@@ -4,4 +4,3 @@ author: "Lainoy"
 description: "Adds a processor to erekir."
 version: "1.0"
 minGameVersion: "160"
-hidden: false
